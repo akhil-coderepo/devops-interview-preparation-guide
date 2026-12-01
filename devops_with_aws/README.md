@@ -2,6 +2,6 @@
 
 To share your interview experience and questions, Add a new file with name in the below format.
 
-<no-of-years>-<designation-of-interview>-<company-name>
+Akhil 4 years of experience and working as DevOps engineer
 
 company-name is optional.
